@@ -1,0 +1,716 @@
+tech: hydrostatic equilibrium - pilot wave merges blocks into a ball,
+tech: chemotaxis - expend 3 research, spores, worms, and fleas can sense unseen mobs and find a path to them
+tech: renormalization - after a boss dies +5 max health and energy, heal to max health and regen to max energy
+tech: replication - expend 4 research, after you construct a bot, construct a second bot of the same type
+tech: ice-VII - 1.5x freeze duration, 1.5x duration for ice IX
+tech: Poincaré recurrence - expend 3 research with time dilation or pilot wave,
+  then restart the level from the pause menu up to 3 times with any field
+tech: wave packet now works with all explosions,
+  explosion and shotgun waves deal 0.9x damage
+tech: the old replication, with +10% duplication and JUNK, is renamed prion
+
+historyBoss
+    legs repeat how you walked, crouched, and jumped, and can be hit
+    sent back along your path by stuns, follows it at 1/3 speed while slowed, and can't drain while stunned
+    if it's sent back 10 seconds, as far as it can go, it turns red, pushes everything nearby away,
+      and runs until it catches up, immune to stuns and slows
+boss: hopperBoss - a hopperBaby that stabs in every direction after a big hop,
+  and tosses out 9 eggs each time it loses 1/4 of its health
+boss: AStarBoss - stays put and launches up to 100 orange bullets that find their way
+  around walls to you, wherever you are, some by the fastest route and some wander,
+  they only give up if they can't reach you or you stay cloaked for 4 seconds
+boss: AStarBoss3 - launches pairs of fast bullets from opposite corners that arrive together,
+  their color shows how far they still have to fly, from violet to red when they reach you,
+  at half health the boss flies to another part of the level
+sneaker and sneakBoss use A* path finding
+snakeBoss and kingSnakeBoss use A* path finding to eat every power up they can reach
+mob: zoomer3 now stops to stab in a few directions when it gets close to you,
+  the old zoomer3 is now the tier 2 zoomer2
+quasarBoss is now an inverted pulsarBoss, its blast hits everywhere except
+  the circle it locks around you, and the circle shrinks as it loses health
+orbitalBoss orbitals spin faster as it loses health, up to 3x
+cleaned up the community and level pool interfaces to match the fake js object style
+moved controls into the settings menu as a pop up window
+pause menu
+    a triangle button spreads your tech over as many columns as fit on screen
+    a recent button sorts your tech by newest first
+
+bug fixes
+  ending an experiment no longer deletes your saved run
+  game speed no longer drifts on displays like 220 Hz and 280 Hz
+  superfluidity hitting a boss no longer shortens the freeze on nearby mobs
+  causality bots follow the rewind trail after time skips and time dilation
+  bosses that push everything away now also push homing bullets, like ice IX
+  historyBoss no longer starts partly sunk into the ground at the level entrance
+  historyBoss and history effects line up with your path after a level flips upside down
+  zoomers no longer bump into each other or other mobs
+  snakeBoss waits to spawn until you have a gun, so it can't eat your first one
+  walking on a sliding block pushes it back, so you can't surf on it faster and faster
+
+
+
+
+
+
+*********************************************************** TODO *****************************************************
+
+do something with lightning bullets
+    maybe redo the graphics for the bullets
+        I like the animation from adhesion - static electricity skin tech
+tech - shotgun lightning mode
+  add to tech shell as well
+
+tech:   - after _____ convert you momentum into ________
+  into a explosion (that doesn't include you)
+  into a slug (bullet)
+  triggers
+    deflection
+    rewind
+    button, field, tap down x3
+
+lore chapter 7
+  the narrators don't recognize the player
+  because at some point you switched worlds the story is now very different (maybe, you don't have to do it this way)
+    add a switch worlds counter to local storage
+  the AI is trying to adjust the electron hole physical constant values that govern PNP and NPN type technology
+  so no solar panels, LEDs, and of course transistors.  computers will stop working everywhere
+  conflicts
+    is no computers bad
+    danger of adjusting universal constants leading to issues
+  resolution
+    new electron constant physics rules spreads through spacetime at the speed of light
+    the only way to escape the effects would be to escape the black hole the universe is inside.(Cosmological Natural Selection)
+      how?  FTL/wormhole stuff
+    once outside our black hole it's easier to undo the changes to constants
+    what is it like outside our universes black hole?
+      it's a thermodynamically heat death situation similar to the "Penrose diagram" for black holes
+        or it's just another alternate reality // not this
+      make a new level or a zone on the null level with no gravity, and maybe some strange particle graphics of something
+        the level should be zoomed out really far to show there is nothing
+        the player will have to travel around this level gather power ups (coupling)
+        maybe there are some required tech to survive on this level and to be able to gather the needed items?
+          Unified Field Theory
+            maybe you need to do something with multiple fields
+          Grand Unified Theory
+            maybe you need a ton of coupling?
+          many-worlds?
+            maybe you have to swap realities at least 10 times or something on the same run?
+          Lie group x4 - thematically relevant
+          fine-structure constant - thematically relevant
+    eventually the player makes a choice to allow or prevent the breaking of semi conductors
+      if you allow it to occur n-gon stops working (until you reset local storage)
+      when you try to play n-gon it's different?
+      if you stop the change n-gon continues to work.
+        something interesting should happen?
+          undefined are converted to some cool new effect?
+  make a long list of cool console commands  and hide them in the game
+  hide in lore
+    new chapter
+      -->ask player to enter in console commands to progress
+
+Simplex Noise Vector Flow Field that interacts with the player
+  perlin noise
+  https://chatgpt.com/c/6a39c218-7f44-83e8-9a5d-e2273a68e7cb
+  implementation ideas
+    on/off setting checkbox
+    player effects flow field like wind
+    wind can add velocity to stuff
+      blocks, power ups
+    map elements block wind?
+
+ngon means tasty in vietnamese
+  make a JUNK tech around this?
+
+
+filament
+  tech: - filament tip is pulled towards blocks?, power ups?, mobs?
+    and does something good when it touches them
+      maybe isoWave360
+
+make a new power up that is
+  large and orange or red
+  trade health for +dmg
+
+mob attack - crash on top of player when above
+  mob flies towards player, but aims for a space above the player (if there is no map of body elements int the way)
+mob attack - run towards player when in same vertical row
+
+Boltzmann brain
+  do something with a low probability to occur.
+    remove the level and get rid of player legs?
+      convert with ship tech
+    chance to spawn something good?
+  JUNK tech?
+
+
+tech, field? base game? - doing damage heals 1x (less?) of the last damage taken
+  so you can't heal if you take damage twice before doing enough damage
+    should work similar to the cloaking heal tech
+  how much damage? change in m.health needs to match total damage done to mobs
+  makes sense as a field tech
+    ?plasma torch, pilot wave, molecular assembler
+    couple scale with coupling
+
+mob: weeping angle - spawns long lasting bullets, like seekers, but called weepers
+  tier 3
+mob: weepers - bullet
+  when you aren't facing it or blocked line of site
+    moves extra fast
+    can harm player on collision
+  player can see
+    invincible
+    frozen/not moving/slow moving?
+
+tech - benefit if you haven't killed any mobs on this level
+  what about mobs that die on level spawn from falling blocks?
+tech - benefit in the first 20 seconds of the level
+
+tech: conformal - remove the research costs of all tech
+  conformal - similar rules for small and big scales  linked to holographic principle
+  there's about 15 tech with a research cost
+
+procedural animation
+  https://www.youtube.com/watch?v=qlfh_rv6khY
+
+Boss (or mob) that quickly moves towards player, but then moves perpendicularly to player, like dodging
+  could respond to when player presses fire key or to when it takes damage
+
+new snakeBoss type that eats mobs
+  each time it eats:
+    heal?
+      get shield if full?
+    make boss longer (if snake)
+    get shield
+    get orbitals
+    spawn spawns (little red square mobs)
+  when boss dies
+    spawn eaten mobs?
+    spawn generic mobs?
+    nothing
+  make snake new colors, width
+
+Boss mob - takes a snapshot of the positions of all mobs, player, blocks, power ups.
+  Then 3 seconds later it teleports everything back to those spots.
+  after snap shot is stored draw outline of body positions for a second to show the change
+  immune after snapshot?   or  immune after teleport?
+Boss mob - records the position of mobs every few cycles
+  makes a ghost copy of the mob that is delayed by a few seconds
+    ghost can damage player, but doesn't have a matter.js object
+  gives mobs short snake tails, like snakeBoss
+  brings 1 mob back to life every few seconds
+
+tech: atomic pile - lose 1 health if you are above the maximum energy
+  generate energy for each nearby mob?
+  do damage?
+  plasma torch tech?
+
+tech: Energy generation increases with your velocity
+  Newtons' 3rd law?
+
+explosions have a chance to spawn spores
+  infinite feedback loop with spores that explode?
+
++40% foam size
++40% foam damage
+-40% foam ammo gain
+When foam is in an explosion it also explodes with size proportional to the size of the foam bubble
+Requires foam, explosion source, not aerogel
+
+Cosmological natural selection:  do something with black holes
+  spawn black hole mobs
+    after bosses die?
+    after any mob dies
+    at the start of new levels
+    make new black hole bullet mobs
+
+super-bot:  fires super balls
+
+Tech: relativity
+  Simulation speed scales with movement speed. When still, time moves at 0.4 speed, at full walking speed it’s 1. (So if you’re falling or something and you move faster the simulation will be faster than usual)
+  Also a damage and/or defense boost to make it worth using
+
+wormhole tech - teleport away mobs with mass below 3 when they get too near the player
+    short CD, small energy cost, only mobs below a mass
+
+
+mob status effect - vulnerability
+  mobs take 4x damage for __ time
+    afterwards mobs go back to normal damage taken
+    graphical effect while they take extra damage
+    needs to come from a "rare"ish effect
+  merge with the decloaking damage effect
+    decloaking gives all mobs (nearby??) a 3x damage taken status?
+  this can be merged with the stun crit damage tech
+    also the increased damage every hit tech?
+      bad idea because the graphical effect will be too annoying
+
+tech: sporangium that grow little trees
+  the trees have an area of effect damage for about 6-10 seconds
+  maybe something similar to radioactive drones, but maybe a few smaller shapes
+
+hookBoss fires a hook that pulls player towards it
+  hook does a bit of damage
+  player targeted unless cloaking
+  also add effect to finalBoss
+
+
+Boss that shoots out a ring of bullets, then after a few seconds it gravitates the bullets back
+
+rewindBoss:  after hitting 1/5 damage thresholds the boss rewinds back in time to where it was a few seconds ago
+  track it's data like player history
+
+
+training
+  replace all mob clear triggers with button triggers?
+  gun rooms: (different mobs type in each room)
+    different mobs in each room
+      how to introduce mob shields?
+      "hopper" "slasher" "shooter "grenadier" "striker" "laser" "stabber" "springer" "pulsar" "launcher" "launcherOne" "exploder" "sneaker" "sucker" "sniper" "spinner" "grower" "beamer" "focuser" "spawner" "ghoster"
+    spores - use 1 ammo to take out several mobs at once,  you have to block with your shield until the mobs die
+    drones - use mouse to bring drones around a couple corners
+    foam - slow boss mob, and run away
+    laser - reflect off walls to hit mobs
+  field rooms:
+    standing wave - bullets come from every direction
+    perfect diamagnetism - drop field to rapid stream of bullets and fire gun at them
+    negative mass - fly over a bunch of ground based mobs , hoppers
+    molecular assembler - guide drones around the corner
+    plasma torch - nothing fancy, just kill mobs
+    time dilation - get past some mobs
+    cloaking - sneak past mobs to collect some heals
+    pilot wave - toss blocks at mobs
+    worm hole - teleport past lasers
+
+Plasma Burner: upgrade for plasma torch, basically just a jet engine. does high damage, but short range, mostly for player movement.
+  maybe reduce gravity to really low then apply a vector away from mouse direction
+
+
+
+tech: Standing Wave: Shockwave. Use FIELD button to shrink your shield and charge up, release to unleash a Shockwave.
+
+tech: quantized shields - harmonic standing wave field can only lose 33 energy per hit
+  draw 1,2,3 levels of the field based on energy?
+  the blocked value only scales up to 2x or 4x (33 energy) blocked
+  doesn't stack with spherical tech
+
+
+******************************************************** MOBS ********************************************************
+
+mob that charges up and then fires many bullets at once in a connect
+
+mob mechanics
+  use the force at a location effect, like the plasma field
+    Matter.Body.applyForce(who, path[1], force)
+
+mob: molecule shapes - 2 separate mobs joined by a bond
+  use constraints: just spawn 2x or 3x groupings
+    low friction so they can spin around
+    spin when attacking player?
+      increase constraint length when attacking
+
+Mob: "Tentacle": Sits on wall. Is a black blob. When you get near it, reaches out and grabs you, similar to wires. Does not deal damage.
+  maybe it could be immune to damage? but it is spawned by an actual mob
+
+******************************************************** SOUND ********************************************************
+
+add sounds
+  https://developer.mozilla.org/en-US/docs/Web/API/OscillatorNode
+  https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API/Advanced_techniques
+  style
+    interesting chords, like music, mixolyd
+    can fade into the background
+    chords gradual rise and fall in volume
+    shouldn't be traditional effects
+  adjust volume with distance
+  mute option to settings
+  end all sounds with each new level
+  write some functions to produce sounds
+  will this effect performance?
+    https://padenot.github.io/web-audio-perf/
+    "Web Audio API implementation use two threads", so it probably isn't much of an issue
+  when to make sounds?
+    if near some strange thing in the level
+    after grabbing a power up, in the selection menu
+    from mobs, damage,inside field
+    when activating fields: time, negative mass,
+
+    //setup audio context
+    function tone(frequency) {
+        const audioCtx = new(window.AudioContext || window.webkitAudioContext)();
+        const oscillator = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        gainNode.gain.value = 0.25; //controls volume
+        oscillator.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+        oscillator.type = "sine"; // 'sine' 'square', 'sawtooth', 'triangle' and 'custom'
+        oscillator.frequency.value = frequency; // value in hertz
+        oscillator.start();
+        return { oscillator: oscillator, audioCtx: audioCtx }
+    }
+    // https://www.fresnostate.edu/folklore/Olson/JUSTINT.HTM
+    // mixolyd. C      D       E      F+    G      A+    B
+    // key=G   264    297     330   356.40 396*   445.50 495
+    // const t264 = tone(264)
+    // t264.oscillator.stop(t264.audioCtx.currentTime + 2) //in seconds, not milliseconds for some reason
+    // tone(297)
+    // tone(330)
+    // tone(356.40)
+    // tone(396)
+    // tone(445.50)
+    // tone(495)
+
+Freesound Freesound - A collaborative database of Creative Commons licensed sounds. Has a huge collection with specific game-sound tags game-sound for easy filtering.
+OpenGameArt.org Library of Game Sounds | OpenGameArt.org - Specifically focused on game assets with music and sound effects for creating video games Library of Game Sounds | OpenGameArt.org. They can even generate credits files for attribution.
+Pixabay Download Free Game Sound Effects - Royalty-Free Video Game Sounds | Sound Library - Pixabay - Offers royalty-free video game sound effects Download Free Game Sound Effects - Royalty-Free Video Game Sounds | Sound Library - Pixabay that are easy to use.
+Mixkit Download Free Game Sound Effects | Mixkit - Has 36 free game sound effects Download Free Game Sound Effects | Mixkit including arcade games sounds to sporting game samples Download Free Game Sound Effects | Mixkit.
+Zapsplat Game Developer Sounds | Download FREE Game Developer sound effects | Zapsplat - Thousands of free sounds for game developers, including action tones, win, bonus, level up, coins Game Developer Sounds | Download FREE Game Developer sound effects | Zapsplat.
+
+******************************************************* DESIGN ******************************************************
+
+priorities
+  synergies between tech
+    difficult to achieve synergies that feel so powerful they are game breaking / changing
+  randomized content that adds repeatability
+    bosses, mobs, levels, tech
+  graphical indicators of tech effects and quantity
+  clarity of mechanics
+  subtle lore and world building woven into unexpected places
+
+list of powerful synergies
+  CPT + high energy regen
+  research + Peer Review + bot fabrication + ersatz bots + various bot upgrades
+  harpoon + high fire rate + alternator + time dilation
+  electronegativity and high energy?
+    electronegativity + anyon + duplication + Maxwells demon + interest + pair production
+  chain reaction + invulnerable + Abelian group = clear all mobs on level
+  Wormhole + manifold + that one upgrade that makes wormholes super cheap on energy + that one upgrade that makes them stop time
+  Unified Field Theory+Lots of duplication tech (and wormhole)+Inductive Charging+Energy Conservation+Virtual Particles+Residual Dipolar Coating
+
+
+******************************************************* PERFORMANCE REFERENCE ******************************************************
+
+measured 2026-10-08 on the old computer (about 7 year old Intel Mac desktop), headless Chrome 154.0.8037.99, 1280 x 800 canvas, zoom 1600
+all times below are approximate microseconds (µs); 1 ms = 1,000 µs; a 60 fps frame has a 16,667 µs budget
+
+quiet initial: 23 map pieces, 3 native blocks, no mobs, power ups, bullets, bots, or extra tech
+quiet ruins: 934 map pieces, 38 native blocks, no mobs, power ups, bullets, bots, or extra tech
+"empty" below uses these quiet maps, keeping their native blocks and terrain
+
+whole-frame baselines (total cost, not added cost):
+  empty initial, with background graphics                 ~41 µs
+  empty initial, without decorative background graphics   ~35 µs  (~4 µs saved in paired measurements)
+  initial with 30 research power ups                      ~49 µs
+  empty ruins                                            ~415 µs
+  physics update alone in these baselines                 ~13 µs initial / ~365 µs ruins
+  removing initial's background keeps terrain, blocks, physics, and the exit; removes wires, room fills, and ceiling shades
+
+thing                                         added per frame: initial   added per frame: ruins   code alone: initial / ruins
+30 research power ups                         ~15 µs                     ~25 µs                   ~6 / ~6 µs
+100 research power ups                        ~45 µs                     ~80 µs                   ~17 / ~17 µs
+30 extra loose 30 x 30 blocks                 ~9 µs (noise)              ~20 µs                   ~5 / ~8 µs
+100 extra loose 30 x 30 blocks                ~35 µs                     ~65 µs                   ~13 / ~17 µs
+negative mass selected, field off             noise                      ~20 µs (noisy)           <1 / ~1.5 µs
+negative mass on, drifting, radius 650        ~3 µs (noise)              ~6 µs (noise)            ~2.9 / ~4 µs
+base plasma torch on                          ~4 µs (noise)              ~20 µs                   ~4 / ~15 µs
+one plasma ball in flight, radius 40          ~8 µs (noise)              ~25 µs (noisy)           ~7 / ~20 µs
+standing wave, passive shield                 ~4 µs (noise)              ~6 µs (noise)            ~4 / ~5 µs
+perfect diamagnetism, field button held       noise                      ~4 µs (noise)            ~40 / ~60 µs
+metamaterial cloaking, cloaked vs decloaked   ~6 µs (noise)              noise                    ~5 / ~7 µs
+30 nails in flight                            ~25 µs                     ~30 µs                   <1 / <1 µs
+30 super balls in flight, radius 8            ~30 µs                     ~40 µs (noisy)           <1 / ~1.3 µs
+30 spores, no targets                         ~20 µs                     ~30 µs (noisy)           <1 / ~1.5 µs
+20 drones, no targets or power ups            ~20 µs                     ~30 µs (noisy)           ~1.3 / ~1.3 µs
+30 unattached foam blobs, radius 10           ~170 µs                    ~490 µs                  ~125 / ~420 µs
+10 nail bots, idle with no targets            ~8 µs (noise)              ~10 µs (noisy)           <1 / ~1.4 µs
+20 starter mobs, radius 16, active AI         ~45 µs                     ~65 µs                   ~15 / ~20 µs
+final boss, full health, before damage        ~6 µs (noise)              ~9 µs (noise)            <1 / ~1.2 µs
+final boss, damaged, first active attack      ~580 µs                    ~760 µs                  ~505 / ~610 µs
+line-of-sight setting on (before sight grid)  ~240 µs                    ~5,150 µs                ~220 / ~4,950 µs
+16 base shotgun pellets, one airborne volley  ~30 µs                     ~30 µs                   ~17 / ~20 µs
+10 longitudinal wave arcs, radius 200-300     ~140 µs                    ~375 µs                  ~125 / ~360 µs
+10 base missiles in flight, no targets        ~15 µs                     ~20 µs (noisy)           ~3 / ~3 µs
+10 base grenades in flight, before explosion  ~15 µs                     ~15 µs (noisy)           <1 / <1 µs
+10 unguided harpoons in flight, no rope       ~10 µs                     ~30 µs                   <1 / <1 µs
+20 unarmed mines still in flight              ~30 µs                     ~240 µs                  ~3 / ~220 µs
+20 armed mines, no targets                    ~20 µs                     ~15 µs                   <1 / <1 µs
+30 ice IX projectiles, no targets             ~30 µs                     ~35 µs (noisy)           ~2.8 / ~4 µs
+30 worms, no targets                          ~45 µs                     ~60 µs                   ~13 / ~15 µs
+30 fleas, no targets                          ~30 µs                     ~295 µs                  ~4 / ~275 µs
+10 extra loose 30 x 30 blocks                 ~6 µs (noise)              ~8 µs (noise)            ~3 / ~6 µs
+300 extra loose 30 x 30 blocks                ~220 µs                    ~255 µs                  ~35 / ~35 µs
+600 extra loose 30 x 30 blocks                ~465 µs                    ~500 µs                  ~60 / ~65 µs
+one visible 100 x 250 mirror vs none          ~8 µs (noise)              ~7 µs (noise)            ~16 / ~20 µs
+one visible 1000 x 1000 mirror vs none        ~10 µs                     ~10 µs (noise)           ~15 / ~20 µs
+10 visible 100 x 250 mirrors vs none          ~120 µs (noisy)            ~255 µs (noisy)          ~110 / ~135 µs
+10 offscreen 100 x 250 mirrors vs none        noise                      ~5 µs (noise)            ~3 / ~3 µs
+visible idle exit vs exit function disabled   ~20 µs (noisy)             ~9 µs (noise)            ~19 / ~25 µs
+visible half-charged exit vs disabled         ~15 µs (noisy)             ~10 µs                   ~19 / ~25 µs
+offscreen idle exit vs function disabled      ~7 µs (noise)              ~15 µs (noisy)           ~2.6 / ~2.8 µs
+visible idle exit reflection on vs off        ~7 µs (noise)              ~5 µs (noise)            ~19 / ~25 µs
+
+new computer: MacBook, Apple M6, 24 GB, measured 2026-12-26, headless Chrome 159.0.8154.113, same canvas and zoom
+the first two rows are totals, the rest are added per frame; old numbers are copied from above
+
+thing                                         initial: old   initial: M6    ruins: old        ruins: M6
+empty map, whole frame                        ~41 µs         ~11 µs         ~415 µs           ~84 µs
+empty map, physics update alone               ~13 µs         ~4 µs          ~365 µs           ~67 µs
+30 research power ups                         ~15 µs         ~5 µs          ~25 µs            ~6 µs
+100 research power ups                        ~45 µs         ~15 µs         ~80 µs            ~21 µs
+100 extra loose 30 x 30 blocks                ~35 µs         ~12 µs         ~65 µs            ~16 µs
+300 extra loose 30 x 30 blocks                ~220 µs        ~40 µs         ~255 µs           ~52 µs
+600 extra loose 30 x 30 blocks                ~465 µs        ~88 µs         ~500 µs           ~110 µs
+30 nails in flight                            ~25 µs         ~4 µs          ~30 µs            ~5 µs
+20 drones, no targets or power ups            ~20 µs         ~4 µs          ~30 µs (noisy)    ~5 µs
+10 base missiles in flight, no targets        ~15 µs         ~2.5 µs        ~20 µs (noisy)    ~2.5 µs
+30 unattached foam blobs, radius 10           ~170 µs        ~45 µs         ~490 µs           ~142 µs
+30 fleas, no targets                          ~30 µs         ~7 µs          ~295 µs           ~150 µs
+20 starter mobs, radius 16, active AI         ~45 µs         ~15 µs         ~65 µs            ~17 µs
+line-of-sight setting on                      ~240 µs        ~52 µs         ~5,150 µs         ~425 µs
+
+  M6 numbers use the 2026-12-26 code; the same M6 running the 2026-10-08 code matched within ~10% except on ruins:
+    empty ruins ~72 µs, foam ~118 µs, fleas ~110 µs, line of sight ~1,420 µs (before the sight grid)
+  with the same 2026-10-08 code the M6 is roughly 3x to 6x faster than the old computer in most rows
+  measured with tools/performance.js (npm run performance), rewritten because the old one wasn't saved, so object positions differ; trust the rough scale, not small differences
+  medians of 12 paired rounds of 256 frames, run twice; the CPU was kept busy so it stayed at full clock speed
+  with one frame per screen refresh the M6 slows its clock to save power, and an empty initial frame varied from ~130 to ~360 µs between runs, not ~11 µs (--paced)
+  rows from the table above that are missing here, code alone, and the menu costs were not measured on the M6
+
+how to read these numbers:
+  added per frame is the paired difference in the complete production normalLoop(), including live physics and draw calls
+  added cost uses each case's paired idle frame, not subtraction of the baseline totals listed above
+  entity additions compare against the same quiet map; negative mass off and standing wave compare against the base field emitter
+  negative mass on, torch, diamagnetism, and plasma ball compare against that same field with its active effect off
+  code alone times powerUps.do(), block drawing, m.hold(), b.bulletDo(), mobs.loop(), or map drawing, as appropriate
+  those code-alone values are the entire named function, including any idle/native work; they are not added costs
+  projectile/bot code alone excludes projectile drawing and physics; mob code includes graphics drawn inside its AI function
+  therefore code alone can be much smaller than added cost, or exceed it when the baseline already does similar work
+  bots/drones/spores have no combat targets; these rows do not estimate their cost while attacking a crowd
+  final boss is spawned into each quiet map at its normal radius 300, at 98.9% health for the damaged row
+  damaged boss has cleared its opening add-wave and uses motionLaser as its first attack; its fractal health graphic is active
+  boss modes are normally randomized; later phases, other attacks, and spawned mobs have different costs
+
+measurement details and limits:
+  rounded medians of six paired round averages; each round times 256 frames per state after warm-up, alternating state order
+  code alone uses a separate instrumented pass of 128 frames per state per round; timers are outside scene resets
+  geometry, energy, projectile counts, and foam size are restored before each frame so cases do not expire or drift
+  rendering runs in short bursts with browser yields between them; normal gameplay files and the testing loadout are unchanged
+  "noise" means the cost is too small to distinguish reliably from normal timing fluctuations; it does not mean zero cost
+  "noisy" means the reported estimate varied substantially between runs; use it for rough scale, not precise comparisons
+  these are CPU execution/Canvas submission timings, not complete GPU/presentation times or measured fps
+  asynchronous graphics work can add costs that these timings miss, particularly fields using compositing
+  this harness differs from the earlier three-row chart; compare rows within this block, not absolute numbers across the two
+  before the sight grid, line of sight on ruins used about 31% of a 60 fps frame budget in added CPU time
+  the damaged boss used about 4.6% of the frame budget and foam used about 3%
+  costs depend on hardware, camera position, collisions, targets, and tech combinations; rows are reference cases and do not simply add together
+
+additional projectile, block, mirror, and exit setup notes:
+  the new projectile rows complete coverage of the remaining base gun projectiles; laser was already measured in the earlier three-row chart
+  projectile rows time existing projectiles, not the cost of spawning a shot, explosions, impact effects, or a gun's sustained firing rate
+  shotgun pellets and ice IX geometry are restored before each timed frame so shrinking does not change the case
+  wave count/radius are restored; the 10 arcs represent overlapping waves already in progress, not 10 waves fired every frame
+  unarmed mines repeatedly scan terrain for landing; armed mines already finished their arming delay and have no targets
+  blocks are spread over clear, non-overlapping grid positions; native blocks remain in the scene
+  these block rows measure mostly free bodies, not the more expensive case of a tightly packed pile or chain of constraints
+  mirror dimensions are world units; at this camera scale 100 x 250 is about 50 x 125 canvas pixels, 1000 x 1000 about 500 x 500
+  mirror off is removal of the effect; offscreen mirrors remain registered and perform their normal culling check
+  mirror code alone includes the ephemera dispatcher; wave code alone includes its drawing and collision queries
+  10 visible mirrors on ruins varied from ~145 to ~430 µs added across the six round averages; the table gives the median
+  exit on vs disabled includes both exit checks and graphics; the reflection-only row keeps checks, ripple, tint, and outline on both sides
+  half-charged exit is held at about 50% charge so it never changes levels; exit positions are placed relative to the same fixed camera
+  exit code alone includes its early request and final draw calls; an offscreen exit still updates and traces its outline
+  normal styles were loaded and representative projectile, mirror, exit, and menu screenshots checked for this expanded reference
+  earlier gameplay rows were refreshed using the same corrected stylesheet setup; normal gameplay source files were not edited
+
+menu costs (different units and meaning from the gameplay table):
+  gameplay is paused for these menus, so there is no recurring game-frame cost while they remain open
+  opening costs are warm repeated opens, not the first page load; the layout column forces the browser to resolve styles/layout after opening
+  opening timings are elapsed function time, including any awaited work; they exclude later paint/GPU presentation and are not isolated CPU samples
+
+menu                                     opening function alone   opening plus style/layout   idle added main-thread CPU
+base experiment menu, full open/reset    ~27,350 µs                ~64,300 µs                  ~414 ms/s
+base pause menu, no guns or extra tech   ~900 µs                   ~1,750 µs                   ~2.2 ms/s (noise)
+tech choose menu, 3 options              ~950 µs                   ~1,900 µs                   ~0.4 ms/s (noise)
+tech choose menu, 6 options              ~1,050 µs                 ~2,400 µs                   ~16 ms/s (choice-dependent)
+
+  idle added CPU is the visible menu's Chrome main-thread task time minus the same page with menu panels hidden
+  sampled three 1.2-second windows per state after settling; ms/s means milliseconds of CPU time per second, not milliseconds per game frame
+  experiment open includes resetting the build/run plus generating the full grid; pause and tech rows generate their respective menus
+  experiment grid had about 6,500 elements; base pause had about 150; choosing different tech changes text, layout, and animations
+  animated descriptions can keep the browser busy even with the game loop stopped; choice-menu idle values are examples, not fixed costs
+  3-option idle samples were ~0.35-2.1 ms/s; 6-option samples ~13-20 ms/s; base pause ~0.8-3.2 ms/s
+  experiment menu's ~414 ms/s extra main-thread work is about 41% of one CPU core; it is not 41% of the whole computer
+  separate paired check: the visible experiment menu used ~420 ms/s total main-thread time normally, ~17 ms/s with CSS animations disabled
+  that animation check kept the game cycle unchanged in every window; the ~17 ms/s includes the browser's background overhead
+  disabling animations was a temporary measurement-only browser override; no menu styles or game behavior were changed
+  menu measurements omit complete GPU/compositor costs, scrolling, typing, tooltips, and cold asset/font loading
+
+******************************************************** LORE ********************************************************
+
+look up sci-fi science ideas here  https://projectrho.com/public_html/rocket/
+
+possible names for tech
+  sidereal - with respect to the stars  (an extra rotation for time keeping)
+  hypergolic - A hypergolic propellant combination used in a rocket engine is one whose components spontaneously ignite when they come into contact with each other.
+  swarm intelligence - for a drone tech
+  metaheuristic - is a higher-level procedure or heuristic designed to find, generate, or select a heuristic (partial search algorithm) that may provide a sufficiently good solution to an optimization problem, especially with incomplete or imperfect information or limited computation capacity
+  stochastic optimization
+  electrostatic discharge
+  Gödel's incompleteness
+  phlogiston theory is a superseded scientific theory that postulated the existence of a fire-like element called phlogiston
+  Laplace's demon was a notable published articulation of causal determinism on a scientific basis by Pierre-Simon Laplace in 1814.[1] According to determinism, if someone (the demon) knows the precise location and momentum of every atom in the universe, their past and future values for any given time are entailed; they can be calculated from the laws of classical mechanics.
+  evolutionary cosmology
+  eternal inflation
+  hypergraph
+  SQUID (for superconducting quantum interference device) is a very sensitive magnetometer used to measure extremely subtle magnetic fields, based on superconducting loops containing Josephson junctions.
+  Josephson junction - superconducting junction used in SQUIDS and quantum computers
+  nuclear pasta - hard matter in neutron star
+  spaghettification
+  nonperturbative
+  D-branes
+  instanton or pseudoparticle
+  soliton  (wave packet that can do strange stuff, like move at different speeds proportional to amplitude)
+  hall effect thrusters (related to magnetism)
+  particle accelerator
+  superluminal signalling
+  lenticular lens:  is an array of lenses, designed so that when viewed from slightly different angles, different parts of the image underneath are shown.
+  p-hacking: JUNK tech effects
+  https://en.wikipedia.org/wiki/High-entropy_alloys  high yield strength and low ductility, high temp resistance
+  https://en.wikipedia.org/wiki/Refractory_metals  hard, high temp resistance
+  https://en.wikipedia.org/wiki/Upper-atmospheric_lightning#Elves
+  prion quine - self replicating protein
+  Unitarity - https://en.wikipedia.org/wiki/Unitarity_(physics) - all probabilities add up to 1, calculations work the same forward and backwards in time
+    this is violated by expansion of the universe
+  https://en.wikipedia.org/wiki/Cosmic_censorship_hypothesis - black holes can't leak
+  Alcubierre warp drive (FTL with negative mass)
+  Spherules - A spherule is a small sphere or spherical body. It can also refer to a thick-walled spherical structure that contains endospores and occurs in the parasitic form of fungi
+  negative entropy
+  memetics
+  magnetorquers - produce spin by pushing on earth's magnetic field
+  Josephson junction - superconducting junction
+  Pyroelectricity - voltage from temp changes - upgrade from piezoelectricity
+  Unruh effect - accelerating makes heat/thermal particles
+  configuration space - holds the position of everything (related to fermions/bosons and particle interactions)
+  radioisotope thermoelectric generator -
+  retrovirus: these things make JUNK DNA so link it somehow to that tech?
+    Upon infection with a retrovirus, a cell converts the retroviral RNA into DNA and sometimes the DNA will be passed on to progeny as JUNK DNA
+  thermoplastic - the stuff in 3-D printers, use for molecular assembler tech
+  ergosphere - region of a spinning black hole that might allow FTL or alternate realities.
+  difference engine - early calculator/computer
+  cyanoacrylate - superglue use for a slowing effect?
+  math terms - integral, derivative, Laplace transform, inflection point
+  quasicrystals - something with low friction, maybe defense?
+  coalescence - things merging together like clouds.  maybe mergin power ups?
+  trihydrogen cation - common molecule in space, dark matter tech?
+  superradiance - laser tech
+  cryocoolers - freezing effects
+  metaphysics - maybe this changes something deep and universal about physics?  not sure
+  cork - used as a heat shield for rockets
+  P = NP - something with speeding up calculation times
+  NP-complete
+  transistivity - something where a>b and b>c ->  a>c
+  lenticular - looks different from different angles (lasers?, cloaking?)
+    every few seconds pick a random skin tech?
+  De Sitter space - simple model of universe related to general relativity (mass-energy?)
+  active optics - something with lasers?  maybe something with diffuse beam getting smaller
+  biofilm - something defensive?  related to spores?
+  thermogalvanic - makes things cold, for no energy
+  intron - noncoding DNA that separates regions of coding DNA,  use for JUNK tech
+  Kolmogorov complexity - how long the computer program code for an algorithm is, related to entropy?
+  r-selection - flea/worm tech - opposite of K-selection, so lots of weaker sproes/fleas
+  gravity wave -
+  tuple - a finite list
+  Navier–Stokes - equations for the movement of fluids
+  renormalization
+  fractal dimension - maybe for surface area?
+  ontic - real (maybe something with research)
+  epistemic - knowledge about whats real, but not strictly real... (maybe something with research)
+  nonagon - nine-sided polygon
+  brute fact - a fact that cannot be explained in terms of a deeper, more "fundamental" fact.
+  involution (function that is it's own inverse, like 1/x)
+  modus tollens (If P, then Q. Not Q. Therefore, not P.)
+  modus ponens (If P, then Q. P. Therefore, Q.)
+  parsimony - just means Occam's razor
+  zero-index waveguide - something for metematerial cloaking field
+  beables - randomly chosen configuration of physical quantities
+  complex, real, imaginary numbers - something with rotation, dimensionality, or quantum spaces
+    maybe negative mass tech?
+  localization - something about many worlds...
+  metallic hydrogen - energy or damage reduction maybe?
+  birefringence - light, laser: light ray to split into two distinct rays traveling at different speeds
+  kinetic bombardment - maybe blocks?
+  Hermitian matrix
+
+
+************************************  level ideas ********************************************************
+
+add some of the new community maps to the base game
+    and remove some of the lowest ranked community maps
+removing community maps that are bugged or trolling
+    removed
+        yingYang
+        tlinat
+        cantilever
+        dojo
+    low ranked but not broken
+        underpass
+        buttonbutton
+
+
+new map vault -
+  color keys and keyButtons and doors
+  black out zones like HVAC
+  motion lasers
+  keep floor flat or mostly flat so keys can be pushed
+
+map: observatory
+  button controls rotation of telescope
+  laser beam shoots out of telescope
+  button opens the dome
+
+new level idea: large map sized blocks that can't be destroyed that the player walks on as a part of the level
+  eventually the blocks fall
+    after fall level progresses to a phase 2 to clean up the blocks or leave them
+    should bosses be killed by falling blocks??
+  how to avoid the large block vibrating/dancing on tiny block issue
+
+new map element - dynamically changing body
+    use a body similar to how you did the spinners and the elevators
+        using map is annoying because you have to update the draw
+    must keep the body convex
+        or just use multiple bodies
+    specifics
+        circle shaped vertices that pulse out when the player hits any part of them
+            like the things in a pinball machine that bounce the ball, but for the player only
+
+************************************  mob/boss ideas ********************************************************
+
+Multi-body bosses connected in new ways
+Ripped armor (inspired by Shadow of the Colossus and Terraria's Golem). A big core covered in armor plates. The plates are real blocks in body[], welded to the core by two offset constraints each, so they turn with it. Bullets just thud off them. You grab a plate with your field and pull; past a stretch threshold the weld snaps and you're holding a heavy plate you can throw at the exposed core. You can also stand on the plates and ride it. It turns block-throwing, n-gon's core verb, into the boss fight.
+
+Marionette. An invulnerable puppeteer floats near the ceiling. Strings (long constraints with pointB on each limb) run down to a hinged ragdoll knight that it yanks around to attack. Cutting a string by shooting its midpoint node makes that limb go limp. With every string cut the puppet collapses and the puppeteer has to come down. It's a real ragdoll with joints, which you don't have yet.
+
+Splitting worm (Terraria's Eater of Worlds). Kill a middle segment and the chain splits into two worms, and the segment nearest the break becomes a new head. Your current snakes and soft grids lose segments in a fixed order; this one makes where you shoot matter. It needs a cap on the number of heads.
+
+Linkage walker (Theo Jansen's Strandbeest). A motor body spins with setAngularVelocity, and a pin-jointed linkage turns that rotation into a real walking gait with stomping feet. Destroy a joint and that leg locks up, so it limps; the gait gets visibly worse as it takes damage. One caveat: Matter's constraints are soft, so a full Jansen linkage may jitter. A simpler 4-bar or Klann linkage is safer.
+
+Flail. A small, fragile core swings a heavy invulnerable ball on a chain of tiny links. The ball smashes blocks and you. Because the chain is real, it wraps around map corners and gets snagged, and you can fight it by tangling it. Grappling or negative-mass the ball to turn it back on the core.
+
+New mechanics
+Grabber (Rain World's Daddy Long Legs). Tentacles latch onto the player with a constraint and reel you toward a mouth. You escape by shooting the tentacle, boosting until it overstretches and snaps, or using your field. This would feel very different from anything in n-gon. It has to release reliably on death, level change and immunity frames.
+
+Ring-out (Smash Bros). Direct damage only builds up a knockback percentage. The boss dies from impact: slamming into a wall above a speed threshold, or being knocked into spikes or a pit. It tries to jump back to safety the way Smash characters recover. Knockback tech, explosions, thrown blocks and negative mass suddenly become the build.
+
+Topple boss (an inverted pendulum, like the active ragdolls in Totally Accurate Battle Simulator). A tall unicycle-like boss keeps itself upright with torque and can't be hurt while it's standing. Hits high up give more leverage. Knock it over and it lies stunned and open until it rights itself, so the stun comes from the physics instead of a timer.
+
+Pressure blob (Gish, LocoRoco). A ring of nodes with perimeter springs plus an outward "gas pressure" force that scales with target area divided by current area. It squishes through gaps and can engulf you: you're inside the ring taking damage and have to shoot your way out. Pop a node and gas jets out of the hole, so it rockets around like a released balloon and shrinks before it reseals. That's a lot of physics comedy from one mechanic.
+
+Entangled pair. Two bodies joined by a wave tether share one health pool. Damaging only one heals it back unless you hit both within a short window, or they swap positions whenever one is hit. It fits n-gon's physics-concept naming.
+
+Radically different
+Parasite: a boss with no body of its own. It's tiny and latches onto the strongest nearby mob with a constraint, buffing and steering it. When the host dies it leaps to the next mob, to a block (and animates it), or to you, where it drags on your movement until you shake it off. You fight it by managing what's around it.
+
+Swallowed. A boss made of a hinged cage of plates eats you, and the fight happens inside it while it rolls around the level like a hamster ball. Gravity relative to the walls keeps shifting, and the organs are inside with you. Hinged plates (pointB) give it a floppy, organic feel. Fast players might clip through the cage, so the bars need to be thick.
+
+Mirror. The boss is your reflection across a line, so your movement drives it. When you fire, it fires the mirrored shot. You can't simply shoot it; you have to steer it into hazards or bank shots off walls. History boss is a time-delayed copy of you; this one is an instant mirror image you control, which makes it a puzzle.
+
+Katamari. A rolling boss welds blocks, power ups and dead mobs onto its surface with rigid offset constraints. As it grows it gets lumpier and rolls unevenly. Shooting off the junk changes how it moves, and the pieces that fly off become hazards.
