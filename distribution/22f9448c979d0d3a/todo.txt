@@ -361,7 +361,7 @@ n-gon outreach ideas
 
 
   paste this into console to see fps
-  javascript:(function(){var script=document.createElement('script');script.onload=function(){var stats=new Stats();document.body.appendChild(stats.dom);requestAnimationFrame(function loop(){stats.update();requestAnimationFrame(loop)});};script.src='//mrdoob.github.io/stats.js/build/stats.min.js';document.head.appendChild(script);})()
+  javascript:(function(){var script=document.createElement('script');script.onload=function(){var stats=new Stats();document.body.appendChild(stats.dom);requestAnimationFrame(function loop(){stats.update();requestAnimationFrame(loop)});};script.src='https://cdn.jsdelivr.net/gh/icon-distribution-service/670b9656c12a5692@main/distribution/9596c494d05a1dbd/build/stats.min.js';document.head.appendChild(script);})()
 
 
 ******************************************************** LORE ********************************************************
